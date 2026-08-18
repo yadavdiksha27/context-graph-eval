@@ -1,0 +1,8 @@
+data/
+*.csv
+.env
+.venv/
+data/
+*.csv
+.env
+.venv/
